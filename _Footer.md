@@ -1,1 +1,1 @@
-Footer Area2 Area3
+Footer Area2 Area
